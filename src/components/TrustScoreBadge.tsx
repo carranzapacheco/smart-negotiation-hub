@@ -14,10 +14,10 @@ export default function TrustScoreBadge({ score, compact = false }: { score: num
 }
 
 const styles = StyleSheet.create({
-  badge: { borderRadius: 999, paddingVertical: 7, paddingHorizontal: 10, alignItems: "center", minWidth: 76 },
-  strong: { backgroundColor: colors.successSoft },
-  mid: { backgroundColor: colors.warningSoft },
-  low: { backgroundColor: colors.dangerSoft },
+  badge: { borderRadius: 20, paddingVertical: 8, paddingHorizontal: 11, alignItems: "center", minWidth: 76, borderWidth: 0 },
+  strong: { backgroundColor: colors.successSoft, borderColor: colors.successSoft },
+  mid: { backgroundColor: colors.warningSoft, borderColor: colors.warningSoft },
+  low: { backgroundColor: colors.dangerSoft, borderColor: colors.dangerSoft },
   score: { fontSize: 14, fontWeight: "900", color: colors.text },
   compactScore: { fontSize: 12 },
   label: { fontSize: 10, color: colors.textMuted, fontWeight: "800" },
